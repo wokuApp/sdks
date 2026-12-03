@@ -168,8 +168,8 @@ reconciling the original operation. Keep keys opaque and credential URLs out of 
 Retry-After is honored; abort signals interrupt backoff.
 
 Configure baseURL for staging. Absolute API paths are rejected and ids are encoded
-as single segments. Company secret keys remain server-side. Tickets and Data Studio
-are Corporate capabilities; API access remains available on every plan.
+as single segments. Company secret keys remain server-side. Tickets are a Corporate
+capability; Data Studio and API access are available on every plan.
 
 See [the example](./examples/journey-hybrid.ts) for a typed four-moment journey with local media, conditional
 webhook content and waits. It remains disabled and sends no evaluations.
