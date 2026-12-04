@@ -1,5 +1,11 @@
 # @wokuapp/sdk
 
+## 0.13.1
+
+### Patch Changes
+
+- bd4d377: README: Data Studio is available on every plan; support tickets stay Corporate (DA-0075).
+
 ## 0.13.0
 
 ### Minor Changes
